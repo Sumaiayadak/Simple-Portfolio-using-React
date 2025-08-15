@@ -1,0 +1,138 @@
+
+.experience-section {
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding-top: 150px;
+  padding-bottom: 60px;
+  margin-bottom: 200px;
+}
+
+
+.experience-title {
+  color: #282828; 
+  margin-bottom: 40px;
+  font-size: 4rem;
+  padding: 40px;
+  background: linear-gradient(135deg, #ffe5b4, #f2b5d4, #c8a2c8);
+  border-radius: 100%;
+  
+  display: inline-block;
+
+  
+  
+}
+
+
+.experience-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+
+}
+
+
+.experience-card {
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  color: #333; 
+  border: 1px solid #ccc; 
+  
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+}
+
+
+.experience-card-body h4,
+.experience-card-body h5 {
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-size: 30px;
+  padding: 20px;
+  font-weight: bolder;
+  
+}
+
+.experience-card-body h6 {
+  margin-bottom: 8px;
+  color: white;
+  padding: 20px;
+  
+}
+
+.experience-card-text {
+  font-size: 15px;
+  line-height: 1.6;
+  padding: 20px;
+  color: #ffffff;
+  margin-top: 30px;
+  
+}
+
+
+
+@media (max-width: 1024px) {
+  .experience-card {
+      width: 45%;
+      padding: 20px;
+  }
+  .experience-title {
+      font-size: 2.2rem;
+  }
+  .experience-card-text {
+      font-size: 0.95rem;
+  }
+  section {
+      padding-top: 100px;
+      padding-bottom: 60px;
+      margin-bottom: 150px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .experience-card {
+      width: 80%;
+      padding: 18px;
+  }
+  .experience-title {
+      font-size: 2rem;
+      margin-bottom: 30px;
+  }
+  .experience-card-text {
+      font-size: 0.9rem;
+  }
+  section {
+      padding-top: 80px;
+      padding-bottom: 50px;
+      margin-bottom: 120px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .experience-card {
+      width: 95%;
+      padding: 15px;
+  }
+  .experience-title {
+      font-size: 1.7rem;
+      margin-bottom: 25px;
+  }
+  .experience-card-text {
+      font-size: 0.85rem;
+  }
+  section {
+      padding-top: 60px;
+      padding-bottom: 40px;
+      margin-bottom: 100px;
+  }
+}

@@ -1,0 +1,35 @@
+.custom-navbar {
+  
+  box-shadow: none; 
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+  color: #ffffff ; 
+  background: transparent ; 
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover {
+   color: #f2b5d4 ; 
+  background: transparent ;
+}
+
+.navbar-toggler {
+  border-color: #ffffff; 
+  background: transparent ;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1); 
+  background: transparent ;
+}
+.navbar-brand{
+  padding: 20px;
+  
+  
+    
+
+}
+

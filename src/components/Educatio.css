@@ -1,0 +1,122 @@
+
+.card-container {
+  padding: 20px;
+  box-shadow: #f0f0f0;
+  background: none;
+  display: flex;
+  gap: 20px; 
+  justify-content: center; 
+  flex-wrap: wrap; 
+}
+
+
+.card {
+  color: black; 
+  border-radius: 12px; 
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+  margin: 15px;           
+  padding: 15px;           
+  width: 250px;            
+  box-sizing: border-box;  
+  background: linear-gradient(135deg, #ffe5b4, #f2b5d4, #c8a2c8); 
+  
+}
+
+.card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); 
+}
+
+.card-img-top {
+  width: 100%;             
+  max-width: 200px;        
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 15px auto; 
+  transition: transform 0.3s ease;
+  border: white  3px;
+  
+}
+
+.card-img-top:hover {
+  transform: scale(1.05);
+}
+
+.card-body {
+  padding: 10px; 
+  text-align: center;
+  background: none;
+}
+
+.card-body p {
+  
+  line-height: 1.5;
+  margin: 5px 0; 
+  color: rgb(44, 41, 41);
+  background: none;
+  font-size: 20px;
+  font-weight: bolder;
+  
+
+}
+
+.card-container h3 {
+  color:  #ded8db ;
+  text-align: center; 
+  width: 100%; 
+  margin-bottom: 20px; 
+  font-size: 4rem; 
+  background: none;
+}
+
+
+@media (max-width: 1024px) {
+  .card {
+      width: 220px;
+      margin: 12px; 
+      padding: 12px;
+  }
+  .card-img-top {
+      max-width: 180px;
+      margin-bottom: 12px;
+  }
+  .card-body p {
+      font-size: 0.95rem;
+      margin: 4px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+      width: 45%;
+      margin: 10px; 
+      padding: 12px;
+  }
+  .card-img-top {
+      max-width: 160px;
+      margin-bottom: 10px;
+  }
+  .card-body p {
+      font-size: 0.9rem;
+      margin: 3px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+      width: 90%;
+      margin: 8px 0; 
+      padding: 10px;
+  }
+  .card-img-top {
+      max-width: 140px;
+      margin-bottom: 8px;
+  }
+  .card-body p {
+      font-size: 0.85rem;
+      margin: 2px 0;
+  }
+}

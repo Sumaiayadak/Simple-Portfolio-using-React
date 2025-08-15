@@ -1,0 +1,117 @@
+.projects-title {
+  text-align: center;
+  color: rgb(205, 202, 202);
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  padding-bottom: 20px;
+}
+
+#carouselExampleFade {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.project-card {
+  background: linear-gradient(135deg, #ffe5b4, #f2b5d4, #c8a2c8);    
+  color:black;                 
+  text-align: center;
+  padding: 15px;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.project-card img {
+  object-fit: cover;
+  width: 100%;
+  height: auto; 
+  max-height: 350px;
+  border-radius: 8px;
+}
+
+.project-card h4 {
+  margin-top: 10px;
+  font-size: 30px;
+  color: rgb(33, 32, 32);
+  background: none;
+}
+
+.project-card p {
+  
+  margin: 5px 0 10px 0;
+  color: rgb(38, 37, 37);
+  background: none;
+  font-size: 15px;
+  font-weight: bolder;
+}
+
+.project-card a {
+  display: inline-block;
+  background-color: #22272d;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.project-card a:hover {
+  background-color: #7d838a;
+}
+
+section {
+  margin-bottom: 300px; 
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+
+@media (max-width: 1024px) {
+  .projects-title {
+      font-size: 1.8rem;
+  }
+  #carouselExampleFade {
+      max-width: 700px;
+  }
+  .project-card img {
+      max-height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-title {
+      font-size: 1.6rem;
+  }
+  #carouselExampleFade {
+      max-width: 90%;
+      margin-bottom: 30px;
+  }
+  .project-card img {
+      max-height: 250px;
+  }
+  section {
+      padding-top: 60px;
+      padding-bottom: 60px;
+      margin-bottom: 150px;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-title {
+      font-size: 1.4rem;
+  }
+  .project-card img {
+      max-height: 200px;
+  }
+  section {
+      padding-top: 40px;
+      padding-bottom: 40px;
+      margin-bottom: 100px;
+  }
+}

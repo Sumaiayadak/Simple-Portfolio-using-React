@@ -1,0 +1,58 @@
+.footer {
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, #ffe5b4, #f2b5d4, #c8a2c8);
+
+ 
+    
+}
+
+.footer p {
+  margin: 0;
+  font-size: 1rem;
+  color: rgb(40, 39, 39);
+  background: none;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background: none;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 1.5rem;
+  transition: color 0.3s;
+  background: none;
+}
+
+.social-icons a:hover {
+  color: #8a8886;
+  background: none;
+}
+
+
+@media (max-width: 768px) {
+  .footer p {
+      font-size: 0.9rem;
+  }
+  .social-icons a {
+      font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer p {
+      font-size: 0.8rem;
+  }
+  .social-icons a {
+      font-size: 1.1rem;
+  }
+}

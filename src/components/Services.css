@@ -1,0 +1,148 @@
+.services-img-container {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 10px auto;
+  border-radius: 50%;
+  overflow: hidden;
+  
+  
+}
+
+.services-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+
+.services-caption h5 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+  
+   
+}
+
+.services-caption p {
+  font-size: 1.3rem;
+  color: #f8f9fa;
+  text-align: center;
+  margin-top: 5px;
+  padding: 40px;
+  
+ 
+}
+
+.services-prev-icon,
+.services-next-icon {
+  
+  border-radius: 50%;
+ 
+}
+
+.services-prev,
+.services-next {
+  width: 40px;
+  height: 40px;
+}
+
+.services-container-wrapper {
+  text-align: center;
+  margin-bottom: 300px; 
+  padding-top: 100px;
+  padding-bottom: 100px;
+ 
+  
+}
+
+.services-title {
+  color: rgb(204, 201, 201);
+  font-size: 4rem;
+  margin-bottom: 1.5rem;
+  padding: 40px;
+  
+}
+
+
+@media (max-width: 1024px) {
+  .services-container-wrapper {
+      padding-top: 80px;
+      padding-bottom: 80px;
+      margin-bottom: 200px;
+  }
+
+  .services-title {
+      font-size: 1.8rem;
+  }
+
+  .services-caption h5 {
+      font-size: 1.1rem;
+  }
+
+  .services-caption p {
+      font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .services-container-wrapper {
+      padding-top: 60px;
+      padding-bottom: 60px;
+      margin-bottom: 150px;
+  }
+
+  .services-title {
+      font-size: 1.6rem;
+  }
+
+  .services-img-container {
+      width: 100px;
+      height: 100px;
+  }
+
+  .services-caption h5 {
+      font-size: 1rem;
+  }
+
+  .services-caption p {
+      font-size: 0.8rem;
+  }
+
+  .services-prev,
+  .services-next {
+      width: 35px;
+      height: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services-container-wrapper {
+      padding-top: 40px;
+      padding-bottom: 40px;
+      margin-bottom: 100px;
+  }
+
+  .services-title {
+      font-size: 1.4rem;
+  }
+
+  .services-img-container {
+      width: 80px;
+      height: 80px;
+  }
+
+  .services-caption h5 {
+      font-size: 0.95rem;
+  }
+
+  .services-caption p {
+      font-size: 0.75rem;
+  }
+
+  .services-prev,
+  .services-next {
+      width: 30px;
+      height: 30px;
+  }
+}
